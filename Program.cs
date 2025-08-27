@@ -9,7 +9,7 @@ class Program
 {
     static void Main()
     {
-        string uri = "https://172.16.201.55/ISAPI/Event/notification/alertStream";
+        string uri = "https://172.16.101.11/ISAPI/Event/notification/alertStream";
         string user = "admin";
         string pass = "Intervid";
 
